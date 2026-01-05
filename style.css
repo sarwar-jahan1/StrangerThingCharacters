@@ -1,0 +1,35 @@
+body{
+    max-width: 1270px;
+    background-color: bisque;
+    margin: 0px auto;
+}
+
+.card-container{
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.card img{
+    width: 170px;
+    height: 180px;
+    border-radius: 50%;
+    background-size: cover;
+}
+.container{
+    text-align: center;
+}
+.card{
+    width: 300px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    padding: 20px;
+    border: 2px solid rgb(117, 219, 173);
+    box-shadow: 10px 10px 10px lightcyan;
+}
+#back{
+    background-color: rgb(139, 54, 160);
+    border-radius: 15px;
+}
